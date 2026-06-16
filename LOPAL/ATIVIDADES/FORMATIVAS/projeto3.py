@@ -6,10 +6,7 @@
 # 3. Taxa de Renovação: Se o usuário quiser ficar mais tempo do que o limite do seu perfil, será cobrada uma taxa fixa de R$ 5,00 por dia adicional.
 # 4. Restrição de Categoria: Livros da categoria "Raros" não podem ser emprestados para a Comunidade Geral, apenas para Alunos.
 
-
-print("==================================================")
 print("Bem-vindo à Biblioteca Digital")
-print("==================================================")
 
 print("Perfil Do Usuário")
 print("[1] Aluno")
@@ -26,10 +23,8 @@ else:
     if categoria_livro != 1 and categoria_livro != 2:
         print("Erro: Opção de categoria inválida! O programa será encerrado.")
     elif tipo_usuario == 2 and categoria_livro == 2:
-        print("\\n==================================================")
         print("   STATUS: EMPRÉSTIMO NEGADO")
-        print("   Motivo: Livros 'Raros' são exclusivos para Alunos.")
-        print("==================================================")
+        print(" Motivo: Livros 'Raros' são exclusivos para Alunos.")
 
     else:
         print("\\n--- DETALHES DO EMPRÉSTIMO ---")
