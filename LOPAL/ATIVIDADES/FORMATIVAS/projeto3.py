@@ -6,73 +6,57 @@
 # 3. Taxa de Renovação: Se o usuário quiser ficar mais tempo do que o limite do seu perfil, será cobrada uma taxa fixa de R$ 5,00 por dia adicional.
 # 4. Restrição de Categoria: Livros da categoria "Raros" não podem ser emprestados para a Comunidade Geral, apenas para Alunos.
 
-# import tkinter as tk
-# from tkinter import messagebox, ttk
 
-# def primeira_janela():
-#     nome = nome_usuario.get()
-#     livro = livro_usuario.get()
+print("==================================================")
+print("Bem-vindo à Biblioteca Digital")
+print("==================================================")
 
-#     if nome == "" and livro == "":
-#         messagebox.showwarning("Lembrete!", "Faça sua identificação!")
-#     else:
-#         messagebox.showinfo("Bem-vindo", f"Olá usuário, {nome} e o {livro} escolhido")
+print("Perfil Do Usuário")
+print("[1] Aluno")
+print("[2] Comunidade Geral")
+tipo_usuario = int(input("Informe o tipo de usuário (1 ou 2): "))
 
+if tipo_usuario != 1 and tipo_usuario != 2:
+    print("Erro: Opção de usuário inválida! O programa será encerrado.")
+else:
+    print("\\n--- CATEGORIA DO LIVRO ---")
+    print("[1] Normal")
+    print("[2] Raro")
+    categoria_livro = int(input("Informe a categoria do livro (1 ou 2): "))
+    if categoria_livro != 1 and categoria_livro != 2:
+        print("Erro: Opção de categoria inválida! O programa será encerrado.")
+    elif tipo_usuario == 2 and categoria_livro == 2:
+        print("\\n==================================================")
+        print("   STATUS: EMPRÉSTIMO NEGADO")
+        print("   Motivo: Livros 'Raros' são exclusivos para Alunos.")
+        print("==================================================")
 
-# janela = tk.Tk()
-# janela.title("Biblioteca Comunitária Digital 𑣲⋆")
-# janela.geometry("500x400")
-# janela.configure(bg="light pink")
+    else:
+        print("\\n--- DETALHES DO EMPRÉSTIMO ---")
+        dias_desejados = int(input("Quantos dias você deseja ficar com o livro? "))
 
+        if dias_desejados <= 0:
+            print("Erro: A quantidade de dias deve ser maior que zero.")
+        else:
+            if tipo_usuario == 1:
+                limite_gratis = 14
+                perfil_str = "Aluno"
+            else:
+                limite_gratis = 7
+                perfil_str = "Comunidade Geral"
 
-# lbl_nome =  tk.Label(janela, text="Digite o seu nome: ")
-# lbl_nome.grid(row=0, column=0, pady=10, padx=10)
-# lbl_mensagem = tk.Label(janela, text="Digite o nome do livro: ")
-# lbl_mensagem.grid(row=0, column=0, pady=10, padx=10)
-# lbl_alunocomunidade = tk.Label(janela, text="Alunos ou da Comunidade Geral?")
-# lbl_alunocomunidade.grid(row=1, column=0, pady=10, padx=10)
+            taxa_total = 0.0
+            if dias_desejados > limite_gratis:
+                dias_adicionais = dias_desejados - limite_gratis
+                taxa_total = float(dias_adicionais * 5)
 
-# nome_usuario = tk.Entry(janela, font=("Times New Roman", 14))
-# nome_usuario.grid(row=0, column=1, pady=10, padx=10)
-# livro_usuario = tk.Entry(janela, font=("Times New Roman", 14))
-# livro_usuario.grid(row=1, column=1, pady=10, padx=10)
-# alunnocomunidade_usuario = tk.Entry(janela, font=("Times New Roman", 14))
-# alunnocomunidade_usuario.grid(row=0, column=1, pady=10, padx=10)
+            print("STATUS: Empréstimo Aprovado")
+            print(f"Perfil do Usuário: {perfil_str}")
+            print(f"Dias Solicitados: {dias_desejados} dias")
+            print(f"Dias Gratuitos Permitidos: {limite_gratis} dias")
 
-
-
-# janela.mainloop()
-
-
-# print("Bem-vindo á Bibloteca Digital!")
-
-# while True:
-#     try:
-#         print("Perfil Do Usuário")
-#         print("1-Aluno")
-#         print("2 - Comunidade Geral")
-#         tipodeusuario = int(input("Informe o tipo de usuário (1 - Aluno ou 2 - Comunidade Geral)"))
-        
-#         if tipodeusuario != 1 and tipodeusuario != 2:
-#             print("Erro: Opção de usuário inválida! O programa será encerrado.")
-#         else: 
-#             print("Categoria do Livro!")
-#             print("1 - Normal")
-#             print("2 - Raro")
-#             categoriadolivro = int(input("Informe a categoria do livro 1 ou 2: "))
-
-#         if categoriadolivro != 1 and categoriadolivro !=2:
-#             print("Erro: Opção de categoria inválida! O programa será encerrado.")
-#         elif tipodeusuario == 2 and categoriadolivro == 2:
-#             print("Empréstimo Negado!")
-#             print("Motivo: Livros da Categoria Raros são exclusivos para Alunos.")
-#         else:
-#             print("Detalhes Do Empréstimo")
-#             diasdesejados = int(input("Quantos dias você de seja ficar com o livro?"))
-
-#             if diasdesejados <= 0:
-#                 print("Erro: A quantidade de dias deve ser maior que zero")
-#             else:
-#                 limitetaxazero 
-
-
+            if taxa_total > 0:
+                print(f"Dias Adicionais: {dias_adicionais} dia(s)")
+                print(f"Taxa de Renovação: R$ {taxa_total:.2f}")
+            else:
+                print("Taxa de Renovação: R$ 0.00 (Dentro do limite gratuito)")
