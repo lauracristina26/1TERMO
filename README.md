@@ -10,7 +10,7 @@
 
 ---
 
-### 🌷 Sobre este Repositório
+### 🌷 Sobre este Repositório ִֶָ. ..𓂃 ࣪ ִֶָ🪽་༘࿐
 
 Bem-vindo(a) ao meu repositório do **1º Termo de Desenvolvimento de Sistemas**! 💖  
 
@@ -22,24 +22,24 @@ Este espaço reúne os códigos, projetos práticos, relatórios e anotações d
 
 Durante este primeiro semestre, construí uma base sólida em programação, infraestrutura, hardware e gestão de projetos através das seguintes disciplinas:
 
-* 🧠 **Lógica de Programação**
+* 🧠 **Lógica de Programação** ݁ ˖Ი𐑼⋆
   * Fundamentos de programação e familiarização com **Python**, **VS Code**, **Git** e **GitHub**.
   * Estruturas e condições lógicas, boas práticas de **Clean Code**, introdução à criação de **interfaces gráficas** e noções iniciais de **HTML**.
-* 🔌 **Arquitetura IoT (Internet das Coisas)**
+* 🔌 **Arquitetura IoT (Internet das Coisas)** . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.
   * Funcionamento e conceitos de redes de computadores, Wi-Fi, Internet e Web, além da identificação de **ativos e passivos de rede**.
   * Prototipação e prática com microcontroladores (**ESP32** e **Arduino**) e integração com diversos **sensores**.
   * Elaboração de **relatórios técnicos** utilizando Microsoft Word e aplicação das normas de **formatação ABNT**.
-* 📋 **Levantamento de Requisitos**
+* 📋 **Levantamento de Requisitos** 𝄞⨾💿✮˚.⋆
   * Aplicação de **Metodologias Ágeis** no desenvolvimento de projetos reais.
   * Levantamento e documentação de requisitos de software e estruturação/apresentação de **Pitch** de projetos.
-* 💻 **Sistemas Operacionais**
+* 💻 **Sistemas Operacionais** ๋ ࣭ ⭑๋ ࣭ ⭑
   * Compreensão da arquitetura e funcionamento de um Sistema Operacional (SO).
   * Diferenças entre sistemas de **código aberto e código fechado**, explorando na prática ambientes **Linux e Windows**.
   * Processos de **instalação e configuração de Sistemas Operacionais**.
 
 ---
 
-### 🎀 Tecnologias, Linguagens e Ferramentas Exploradas
+### 🎀 Tecnologias, Linguagens e Ferramentas Exploradas ── ⋆⋅𖤓⋅⋆ ──
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white" />
@@ -56,7 +56,7 @@ Durante este primeiro semestre, construí uma base sólida em programação, inf
 
 ---
 
-### 📂 Organização das Pastas
+### 📂 Organização das Pastas ‧₊ᵎᵎ🍒⋅°✮
 
 ```text
 📦 1-termo-ds
