@@ -18,7 +18,7 @@ Este espaço reúne os códigos, projetos práticos, relatórios e anotações d
 
 ---
 
-### 📚 Disciplinas & Aprendizados
+### 📚 Disciplinas & Aprendizados ──★ ˙🍓 ̟ !!
 
 Durante este primeiro semestre, construí uma base sólida em programação, infraestrutura, hardware e gestão de projetos através das seguintes disciplinas:
 
